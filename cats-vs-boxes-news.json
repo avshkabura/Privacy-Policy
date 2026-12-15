@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "posts": [
+    {
+      "id": "fishing",
+      "date": "2026-12-15",
+      "art": "fishing",
+      "polarSeason": false,
+      "texts": [
+        {
+          "lang": "uk",
+          "title": "Рибалка й кухня",
+          "lead": "Спіймай рибку, приготуй страву й нагодуй бригаду. Ситі котики швидше відкривають коробки.",
+          "body": "Відкрий «Події» й обери ставок. З уловом зазирни на кухню, а готову страву дай котикам у гаражі."
+        },
+        {
+          "lang": "en",
+          "title": "Fishing and cooking",
+          "lead": "Catch a fish, cook a meal and feed your crew. Well-fed cats open boxes faster.",
+          "body": "Open Events and choose the pond. Cook your catch in the kitchen, then feed your cats in the garage."
+        },
+        {
+          "lang": "de",
+          "title": "Angeln und Kochen",
+          "lead": "Fang einen Fisch, koch ein Gericht und füttere dein Team. Satte Katzen öffnen Kisten schneller.",
+          "body": "Öffne „Ereignisse“ und wähle den Teich. Bring deinen Fang in die Küche und füttere die Katzen dann in der Garage."
+        },
+        {
+          "lang": "es",
+          "title": "Pesca y cocina",
+          "lead": "Pesca un pez, prepara un plato y alimenta a tu equipo. Los gatos bien alimentados abren las cajas más rápido.",
+          "body": "Abre «Eventos» y elige el estanque. Lleva tu pesca a la cocina y sirve el plato a los gatos en el garaje."
+        },
+        {
+          "lang": "fr",
+          "title": "Pêche et cuisine",
+          "lead": "Attrape un poisson, prépare un plat et nourris ton équipe. Les chats rassasiés ouvrent les cartons plus vite.",
+          "body": "Ouvre « Événements » et choisis l’étang. Apporte ta prise en cuisine, puis sers le plat aux chats dans le garage."
+        },
+        {
+          "lang": "it",
+          "title": "Pesca e cucina",
+          "lead": "Cattura un pesce, prepara un piatto e sfama la squadra. I gatti sazi aprono le scatole più in fretta.",
+          "body": "Apri «Eventi» e scegli il laghetto. Porta il pescato in cucina e servi il piatto ai gatti in garage."
+        },
+        {
+          "lang": "pl",
+          "title": "Wędkowanie i gotowanie",
+          "lead": "Złów rybę, przygotuj posiłek i nakarm ekipę. Najedzone koty szybciej otwierają kartony.",
+          "body": "Otwórz „Wydarzenia” i wybierz staw. Zanieś złowioną rybę do kuchni, a gotowe danie podaj kotom w garażu."
+        },
+        {
+          "lang": "pt",
+          "title": "Pesca e culinária",
+          "lead": "Pegue um peixe, prepare um prato e alimente a equipe. Gatos de barriga cheia abrem caixas mais rápido.",
+          "body": "Abra “Eventos” e escolha o lago. Leve o peixe para a cozinha e sirva o prato aos gatos na garagem."
+        },
+        {
+          "lang": "ja",
+          "title": "釣りと料理",
+          "lead": "魚を釣って料理を作り、仲間にごはんをあげよう。お腹いっぱいのねこは箱を開けるのが速くなるよ。",
+          "body": "「イベント」から釣り場へ行こう。釣った魚をキッチンで料理して、ガレージのねこたちに食べさせてね。"
+        },
+        {
+          "lang": "ru",
+          "title": "Рыбалка и кухня",
+          "lead": "Поймай рыбку, приготовь блюдо и накорми бригаду. Сытые котики быстрее открывают коробки.",
+          "body": "Открой «События» и выбери пруд. Отнеси улов на кухню и угости котиков в гараже готовым блюдом."
+        }
+      ]
+    },
+    {
+      "id": "polar",
+      "date": "2026-12-15",
+      "art": "polar",
+      "polarSeason": true,
+      "texts": [
+        {
+          "lang": "uk",
+          "title": "Полярна пошта",
+          "lead": "Допоможи котикам розібрати замети й відправити подарунки на санях.",
+          "body": "Торкнися знайденого подарунка. Коли збереш чотири, сани вирушать у рейс. Нагороди чекають в альбомі марок."
+        },
+        {
+          "lang": "en",
+          "title": "Polar Post",
+          "lead": "Help the cats dig through snowdrifts and send gifts by sleigh.",
+          "body": "Tap each gift you find. Once you collect four, the sleigh sets off. Claim your rewards in the stamp album."
+        },
+        {
+          "lang": "de",
+          "title": "Polarpost",
+          "lead": "Hilf den Katzen, sich durch den Schnee zu graben und Geschenke mit dem Schlitten zu verschicken.",
+          "body": "Tippe auf jedes Geschenk, das du findest. Sobald du vier gesammelt hast, fährt der Schlitten los. Deine Belohnungen warten im Briefmarkenalbum."
+        },
+        {
+          "lang": "es",
+          "title": "Correo Polar",
+          "lead": "Ayuda a los gatos a despejar la nieve y enviar regalos en trineo.",
+          "body": "Toca cada regalo que encuentres. Cuando reúnas cuatro, el trineo se pondrá en marcha. Tus recompensas te esperan en el álbum de sellos."
+        },
+        {
+          "lang": "fr",
+          "title": "Poste polaire",
+          "lead": "Aide les chats à déblayer la neige et à envoyer les cadeaux en traîneau.",
+          "body": "Touche chaque cadeau que tu trouves. Une fois les quatre cadeaux réunis, le traîneau part. Tes récompenses t’attendent dans l’album de timbres."
+        },
+        {
+          "lang": "it",
+          "title": "Posta polare",
+          "lead": "Aiuta i gatti a spalare la neve e a spedire i regali in slitta.",
+          "body": "Tocca ogni regalo che trovi. Quando ne raccogli quattro, la slitta parte. Le ricompense ti aspettano nell’album di francobolli."
+        },
+        {
+          "lang": "pl",
+          "title": "Poczta Polarna",
+          "lead": "Pomóż kotom rozkopać zaspy i wysłać prezenty saniami.",
+          "body": "Dotknij każdego znalezionego prezentu. Gdy zbierzesz cztery, sanie ruszą w drogę. Nagrody czekają w albumie znaczków."
+        },
+        {
+          "lang": "pt",
+          "title": "Correio Polar",
+          "lead": "Ajude os gatos a remover a neve e enviar presentes de trenó.",
+          "body": "Toque em cada presente que encontrar. Ao juntar quatro, o trenó partirá. Suas recompensas estão no álbum de selos."
+        },
+        {
+          "lang": "ja",
+          "title": "北極ゆうびん",
+          "lead": "ねこたちと一緒に雪山を掘って、そりでプレゼントを届けよう。",
+          "body": "見つけたプレゼントをタップしよう。4つ集まるとそりが出発するよ。切手帳で報酬を受け取ってね。"
+        },
+        {
+          "lang": "ru",
+          "title": "Полярная почта",
+          "lead": "Помоги котикам разгрести сугробы и отправить подарки на санях.",
+          "body": "Нажимай на каждый найденный подарок. Когда соберёшь четыре, сани отправятся в путь. Награды ждут в альбоме марок."
+        }
+      ]
+    }
+  ]
+}
