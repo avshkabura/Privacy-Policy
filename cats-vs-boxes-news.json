@@ -1,7 +1,75 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "posts": [
+    {
+      "id": "hq-10159",
+      "date": "2026-12-21",
+      "art": "",
+      "polarSeason": false,
+      "texts": [
+        {
+          "lang": "uk",
+          "title": "Зі Штабу на рибалку",
+          "lead": "На нижній панелі є місце для двох улюблених режимів. Які залишиш під лапкою?",
+          "body": "У Штабі відкрий «Усі режими» й натисни «На рибалку». Щоб змінити ярлик, торкнися порожньої зірки на картці режиму й вибери, який із двох замінити.\n\nУ налаштуваннях знайди розділ «Орієнтація» й обери «Вертикально» або «Горизонтально»."
+        },
+        {
+          "lang": "en",
+          "title": "From HQ to the pond",
+          "lead": "There’s room for two favorite modes on the bottom bar. Which ones will you keep within paw’s reach?",
+          "body": "Open All modes at HQ and tap Go fishing. To change a shortcut, tap the empty star on a mode card and choose which of your two favorites to replace.\n\nIn Settings, find Orientation and select Portrait or Landscape."
+        },
+        {
+          "lang": "de",
+          "title": "Von der Zentrale zum Teich",
+          "lead": "Die untere Leiste hat Platz für zwei Lieblingsmodi. Welche möchtest du direkt erreichen?",
+          "body": "Öffne in der Zentrale „Alle Modi“ und tippe auf „Angeln“. Um einen Favoriten zu wechseln, tippe auf den leeren Stern einer Karte und wähle, welchen Modus du ersetzen möchtest.\n\nWähle in den Einstellungen unter „Ausrichtung“ entweder „Hochformat“ oder „Querformat“."
+        },
+        {
+          "lang": "es",
+          "title": "De la Base al estanque",
+          "lead": "Hay sitio para dos modos favoritos en la barra inferior. ¿Cuáles quieres tener a mano?",
+          "body": "Abre «Todos los modos» en la Base y toca «Pescar». Para cambiar un acceso directo, toca la estrella vacía de una tarjeta y elige qué favorito quieres sustituir.\n\nEn «Ajustes», busca «Orientación» y elige «Vertical» u «Horizontal»."
+        },
+        {
+          "lang": "fr",
+          "title": "Du QG à l’étang",
+          "lead": "La barre du bas peut accueillir deux modes favoris. Lesquels veux-tu garder à portée de patte ?",
+          "body": "Au QG, ouvre « Tous les modes » et touche « Pêcher ». Pour changer de raccourci, touche l’étoile vide sur la carte d’un mode et choisis le favori à remplacer.\n\nDans « Paramètres », ouvre la rubrique « Orientation » et choisis « Portrait » ou « Paysage »."
+        },
+        {
+          "lang": "it",
+          "title": "Dalla Base al laghetto",
+          "lead": "La barra in basso ha spazio per due modalità preferite. Quali vuoi tenere a portata di zampa?",
+          "body": "Apri «Tutte le modalità» nella Base e tocca «Pesca». Per cambiare una scorciatoia, tocca la stella vuota sulla scheda di una modalità e scegli quale preferita sostituire.\n\nIn «Impostazioni», cerca «Orientamento» e scegli «Verticale» oppure «Orizzontale»."
+        },
+        {
+          "lang": "pl",
+          "title": "Z bazy nad staw",
+          "lead": "Na dolnym pasku zmieszczą się dwa ulubione tryby. Które chcesz mieć pod łapką?",
+          "body": "W bazie otwórz „Wszystkie tryby” i stuknij „Na ryby”. Aby zmienić skrót, stuknij pustą gwiazdkę na karcie trybu i wybierz, który z ulubionych trybów chcesz zastąpić.\n\nW ustawieniach znajdź sekcję „Orientacja” i wybierz „Pionowo” lub „Poziomo”."
+        },
+        {
+          "lang": "pt",
+          "title": "Da Base ao lago",
+          "lead": "A barra inferior tem espaço para dois modos favoritos. Quais você quer ter ao alcance da pata?",
+          "body": "Na Base, abra “Todos os modos” e toque em “Pescar”. Para trocar um atalho, toque na estrela vazia no cartão de um modo e escolha qual favorito substituir.\n\nEm “Configurações”, procure “Orientação” e escolha “Retrato” ou “Paisagem”."
+        },
+        {
+          "lang": "ja",
+          "title": "本部から釣りに出かけよう",
+          "lead": "画面下のバーには、お気に入りのモードを2つまで登録できるよ。どれにする？",
+          "body": "本部で「全モード」を開いて「釣りに行く」をタップしよう。お気に入りを入れ替えるには、追加したいモードのカードで白抜きの星をタップして、入れ替えるモードを選んでね。\n\n「設定」の「画面の向き」で「縦向き」か「横向き」を選べるよ。"
+        },
+        {
+          "lang": "ru",
+          "title": "Из Штаба на рыбалку",
+          "lead": "На нижней панели есть место для двух любимых режимов. Какие оставишь под лапкой?",
+          "body": "В Штабе открой «Все режимы» и нажми «На рыбалку». Чтобы сменить ярлык, нажми на пустую звёздочку в углу карточки режима и выбери, какой из двух заменить.\n\nВ настройках найди раздел «Ориентация» и выбери «Вертикально» или «Горизонтально»."
+        }
+      ]
+    },
     {
       "id": "fishing",
       "date": "2026-12-15",
@@ -12,61 +80,61 @@
           "lang": "uk",
           "title": "Рибалка й кухня",
           "lead": "Спіймай рибку, приготуй страву й нагодуй бригаду. Ситі котики швидше відкривають коробки.",
-          "body": "Відкрий «Події» й обери ставок. З уловом зазирни на кухню, а готову страву дай котикам у гаражі."
+          "body": "У новому навчанні ставок відкривається після другої коробки. Якщо він ще закритий, перейди до гаража №2. У Штабі відкрий «Усі режими» й натисни «На рибалку». Приготуй улов на кухні й нагодуй котиків у їдальні гаража."
         },
         {
           "lang": "en",
           "title": "Fishing and cooking",
           "lead": "Catch a fish, cook a meal and feed your crew. Well-fed cats open boxes faster.",
-          "body": "Open Events and choose the pond. Cook your catch in the kitchen, then feed your cats in the garage."
+          "body": "The new tutorial unlocks the pond after the second box. If it’s still locked, move on to garage 2. Open All modes at HQ and tap Go fishing. Cook your catch in the kitchen, then feed the cats in the garage canteen."
         },
         {
           "lang": "de",
           "title": "Angeln und Kochen",
           "lead": "Fang einen Fisch, koch ein Gericht und füttere dein Team. Satte Katzen öffnen Kisten schneller.",
-          "body": "Öffne „Ereignisse“ und wähle den Teich. Bring deinen Fang in die Küche und füttere die Katzen dann in der Garage."
+          "body": "Im neuen Tutorial wird der Teich nach der zweiten Kiste freigeschaltet. Ist er noch gesperrt, geh weiter zu Garage 2. Öffne in der Zentrale „Alle Modi“ und tippe auf „Angeln“. Bereite deinen Fang in der Küche zu und füttere die Katzen in der Kantine der Garage."
         },
         {
           "lang": "es",
           "title": "Pesca y cocina",
           "lead": "Pesca un pez, prepara un plato y alimenta a tu equipo. Los gatos bien alimentados abren las cajas más rápido.",
-          "body": "Abre «Eventos» y elige el estanque. Lleva tu pesca a la cocina y sirve el plato a los gatos en el garaje."
+          "body": "En el nuevo tutorial, el estanque se desbloquea al abrir la segunda caja. Si sigue bloqueado, pasa al garaje 2. Abre «Todos los modos» en la Base y toca «Pescar». Prepara el pescado en la cocina y sirve el plato a los gatos en el comedor del garaje."
         },
         {
           "lang": "fr",
           "title": "Pêche et cuisine",
           "lead": "Attrape un poisson, prépare un plat et nourris ton équipe. Les chats rassasiés ouvrent les cartons plus vite.",
-          "body": "Ouvre « Événements » et choisis l’étang. Apporte ta prise en cuisine, puis sers le plat aux chats dans le garage."
+          "body": "Dans le nouveau tutoriel, l’étang se débloque à la deuxième boîte. S’il est encore verrouillé, passe au garage 2. Au QG, ouvre « Tous les modes » et touche « Pêcher ». Prépare ta prise en cuisine, puis sers le plat aux chats à la cantine du garage."
         },
         {
           "lang": "it",
           "title": "Pesca e cucina",
           "lead": "Cattura un pesce, prepara un piatto e sfama la squadra. I gatti sazi aprono le scatole più in fretta.",
-          "body": "Apri «Eventi» e scegli il laghetto. Porta il pescato in cucina e servi il piatto ai gatti in garage."
+          "body": "Nel nuovo tutorial il laghetto si sblocca dopo la seconda scatola. Se è ancora bloccato, passa al garage 2. Apri «Tutte le modalità» nella Base e tocca «Pesca». Cucina il pescato e servi il piatto ai gatti nella mensa del garage."
         },
         {
           "lang": "pl",
           "title": "Wędkowanie i gotowanie",
           "lead": "Złów rybę, przygotuj posiłek i nakarm ekipę. Najedzone koty szybciej otwierają kartony.",
-          "body": "Otwórz „Wydarzenia” i wybierz staw. Zanieś złowioną rybę do kuchni, a gotowe danie podaj kotom w garażu."
+          "body": "W nowym samouczku staw odblokuje się po otwarciu drugiego kartonu. Jeśli wciąż jest zablokowany, przejdź do garażu nr 2. W bazie otwórz „Wszystkie tryby” i stuknij „Na ryby”. Przyrządź rybę w kuchni i nakarm koty w garażowej stołówce."
         },
         {
           "lang": "pt",
           "title": "Pesca e culinária",
           "lead": "Pegue um peixe, prepare um prato e alimente a equipe. Gatos de barriga cheia abrem caixas mais rápido.",
-          "body": "Abra “Eventos” e escolha o lago. Leve o peixe para a cozinha e sirva o prato aos gatos na garagem."
+          "body": "No novo tutorial, o lago é liberado quando você abre a segunda caixa. Se ainda estiver bloqueado, avance para a garagem 2. Na Base, abra “Todos os modos” e toque em “Pescar”. Prepare o peixe na cozinha e sirva o prato aos gatos na cantina da garagem."
         },
         {
           "lang": "ja",
           "title": "釣りと料理",
           "lead": "魚を釣って料理を作り、仲間にごはんをあげよう。お腹いっぱいのねこは箱を開けるのが速くなるよ。",
-          "body": "「イベント」から釣り場へ行こう。釣った魚をキッチンで料理して、ガレージのねこたちに食べさせてね。"
+          "body": "新しいチュートリアルでは、2つ目の箱を開けると釣り場に行けるよ。まだロックされていたら、ガレージ2まで進もう。本部で「全モード」を開き、「釣りに行く」をタップ。釣った魚をキッチンで料理して、ガレージの食堂でねこたちに食べさせてね。"
         },
         {
           "lang": "ru",
           "title": "Рыбалка и кухня",
           "lead": "Поймай рыбку, приготовь блюдо и накорми бригаду. Сытые котики быстрее открывают коробки.",
-          "body": "Открой «События» и выбери пруд. Отнеси улов на кухню и угости котиков в гараже готовым блюдом."
+          "body": "В новом обучении пруд открывается после второй коробки. Если он ещё закрыт, перейди в гараж №2. В Штабе открой «Все режимы» и нажми «На рыбалку». Приготовь улов на кухне и накорми котиков в столовой гаража."
         }
       ]
     },
