@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "posts": [
     {
       "id": "foreman-club-10187",
@@ -80,61 +80,61 @@
           "lang": "uk",
           "title": "Хто носить коронку?",
           "lead": "Хочеш побачити, як лапки дряпають коробки? Спробуй зум у версії 1.1.77 для Android!",
-          "body": "У гаражах, на мегаскладах і в «Полярній пошті» розведи два пальці, щоб наблизити поле, або зведи їх, щоб віддалити. Або натискай + та −. Торкнися відсотка, щоб повернутися до 100%.\n\nУ найсильніших котиків на полі біля рівня сяє золота коронка. Якщо котик один або всі одного рівня, коронок не буде."
+          "body": "У гаражах, на мегаскладах і в «Полярній пошті» розведи два пальці, щоб наблизити поле, або зведи їх, щоб віддалити. Або натискай + та −. Торкнися відсотка, щоб повернутися до 100%.\n\nЗолота коронка біля рівня допомагає знайти найсильніших котиків. У гаражі з кнопкою «Черга» вона також позначає бригадира, навіть якщо всі котики одного рівня або котик лише один. Поки бригадир виконує чергу, коронка залишається в нього."
         },
         {
           "lang": "en",
           "title": "Who wears the crown?",
           "lead": "Zoom in for a closer look at your cats in version 1.1.77 for Android!",
-          "body": "In garages, mega warehouses and Polar Post, spread two fingers to zoom in or pinch to zoom out. You can also tap + or −. Tap the percentage to go back to 100%.\n\nLook for a gold crown next to the level of each of your strongest cats on the board. No crowns appear if you have just one cat or all your cats are at the same level."
+          "body": "In garages, mega warehouses and Polar Post, spread two fingers to zoom in or pinch to zoom out. You can also tap + or −. Tap the percentage to go back to 100%.\n\nThe gold crown next to a level helps you spot your strongest cats. In garages with a Queue button, it also marks the foreman, even if all your cats are the same level or you have just one. The foreman keeps the crown until the queue is done."
         },
         {
           "lang": "de",
           "title": "Wer trägt die Krone?",
           "lead": "Mit Version 1.1.77 für Android kannst du ganz nah an deine Katzen heranzoomen!",
-          "body": "Zieh in Garagen, Megalagern und bei der Polarpost zwei Finger auseinander, um heranzuzoomen, oder zusammen, um herauszuzoomen. Du kannst auch auf + oder − tippen. Tippe auf die Prozentzahl, um zu 100 % zurückzukehren.\n\nDie stärksten Katzen auf dem Spielfeld haben jeweils eine goldene Krone neben ihrer Stufe. Ist nur eine Katze da oder haben alle dieselbe Stufe, siehst du keine Kronen."
+          "body": "Zieh in Garagen, Megalagern und bei der Polarpost zwei Finger auseinander, um heranzuzoomen, oder zusammen, um herauszuzoomen. Du kannst auch auf + oder − tippen. Tippe auf die Prozentzahl, um zu 100 % zurückzukehren.\n\nAn der goldenen Krone neben der Stufe erkennst du deine stärksten Katzen. In Garagen mit der Schaltfläche „Liste“ zeigt sie auch, wer die Arbeit leitet. Das gilt auch bei gleicher Stufe oder nur einer Katze. Die Krone bleibt bei dieser Katze, bis die Liste abgearbeitet ist."
         },
         {
           "lang": "es",
           "title": "¿Quién lleva la corona?",
           "lead": "¡Usa el zoom para ver a tus gatos de cerca en la versión 1.1.77 para Android!",
-          "body": "En los garajes, los megaalmacenes y el Correo Polar, separa dos dedos para acercar la imagen o júntalos para alejarla. También puedes tocar + o −. Toca el porcentaje para volver al 100 %.\n\nCada uno de los gatos más fuertes del tablero lleva una corona dorada junto a su nivel. Si solo hay un gato o todos tienen el mismo nivel, no verás coronas."
+          "body": "En los garajes, los megaalmacenes y el Correo Polar, separa dos dedos para acercar la imagen o júntalos para alejarla. También puedes tocar + o −. Toca el porcentaje para volver al 100 %.\n\nLa corona dorada junto al nivel te ayuda a encontrar a los gatos más fuertes. En los garajes con el botón «Cola», también señala al capataz, aunque todos tengan el mismo nivel o solo haya un gato. El capataz conserva la corona hasta terminar la cola."
         },
         {
           "lang": "fr",
           "title": "Qui porte la couronne ?",
           "lead": "Dans la version 1.1.77 pour Android, zoome pour admirer tes chats de près !",
-          "body": "Dans les garages, les méga-entrepôts et la Poste polaire, écarte deux doigts pour zoomer ou rapproche-les pour dézoomer. Tu peux aussi toucher + ou −. Touche le pourcentage pour revenir à 100 %.\n\nUne couronne dorée apparaît à côté du niveau de chacun des chats les plus forts du plateau. Si un seul chat est présent ou si tous ont le même niveau, aucune couronne ne s’affiche."
+          "body": "Dans les garages, les méga-entrepôts et la Poste polaire, écarte deux doigts pour zoomer ou rapproche-les pour dézoomer. Tu peux aussi toucher + ou −. Touche le pourcentage pour revenir à 100 %.\n\nLa couronne dorée à côté du niveau t’aide à repérer les chats les plus forts. Dans les garages avec le bouton « File », elle indique aussi le chef d’équipe, même si tous les chats ont le même niveau ou s’il n’y en a qu’un. Il garde sa couronne jusqu’à la fin de la file."
         },
         {
           "lang": "it",
           "title": "Chi porta la corona?",
           "lead": "Nella versione 1.1.77 per Android puoi usare lo zoom per vedere i tuoi gatti da vicino!",
-          "body": "Nei garage, nei megamagazzini e nella Posta polare, allarga due dita per ingrandire la visuale o avvicinale per rimpicciolirla. Puoi anche toccare + o −. Tocca la percentuale per tornare al 100%.\n\nAccanto al livello di ciascuno dei gatti più forti in campo compare una corona dorata. Se c’è un solo gatto o se tutti hanno lo stesso livello, non vedrai corone."
+          "body": "Nei garage, nei megamagazzini e nella Posta polare, allarga due dita per ingrandire la visuale o avvicinale per rimpicciolirla. Puoi anche toccare + o −. Tocca la percentuale per tornare al 100%.\n\nLa corona dorata accanto al livello ti aiuta a trovare i gatti più forti. Nei garage con il pulsante «Coda» indica anche il caposquadra, anche se tutti i gatti sono dello stesso livello o ce n’è uno solo. Il caposquadra tiene la corona finché non completa la coda."
         },
         {
           "lang": "pl",
           "title": "Kto nosi koronę?",
           "lead": "W wersji 1.1.77 na Androida możesz przybliżyć planszę i przyjrzeć się kotkom z bliska!",
-          "body": "W garażach, megamagazynach i na Poczcie Polarnej rozsuń dwa palce, aby przybliżyć widok, lub zsuń je, aby go oddalić. Możesz też użyć przycisków + i −. Dotknij wartości procentowej, aby wrócić do 100%.\n\nZłota korona pojawia się obok poziomu każdego z najsilniejszych kotów na planszy. Jeśli jest tylko jeden kot albo wszystkie mają ten sam poziom, nie zobaczysz koron."
+          "body": "W garażach, megamagazynach i na Poczcie Polarnej rozsuń dwa palce, aby przybliżyć widok, lub zsuń je, aby go oddalić. Możesz też użyć przycisków + i −. Dotknij wartości procentowej, aby wrócić do 100%.\n\nZłota korona obok poziomu pomaga znaleźć najsilniejsze koty. W garażach z przyciskiem „Kolejka” wskazuje też brygadzistę, nawet gdy wszystkie koty mają ten sam poziom albo jest tylko jeden kot. Brygadzista zachowuje koronę do końca kolejki."
         },
         {
           "lang": "pt",
           "title": "Quem usa a coroa?",
           "lead": "Na versão 1.1.77 para Android, use o zoom para ver seus gatos de pertinho!",
-          "body": "Nas garagens, nos mega-armazéns e no Correio Polar, afaste dois dedos para ampliar a imagem ou junte os dedos para reduzi-la. Você também pode tocar em + ou −. Toque na porcentagem para voltar a 100%.\n\nCada um dos gatos mais fortes do tabuleiro ganha uma coroa dourada ao lado do nível. Se houver só um gato ou se todos estiverem no mesmo nível, nenhuma coroa aparecerá."
+          "body": "Nas garagens, nos mega-armazéns e no Correio Polar, afaste dois dedos para ampliar a imagem ou junte os dedos para reduzi-la. Você também pode tocar em + ou −. Toque na porcentagem para voltar a 100%.\n\nA coroa dourada ao lado do nível ajuda a identificar os gatos mais fortes. Nas garagens com o botão “Fila”, ela também indica o chefe da equipe, mesmo que todos os gatos tenham o mesmo nível ou só haja um gato. O chefe fica com a coroa até terminar a fila."
         },
         {
           "lang": "ja",
           "title": "王冠をかぶるのはだれ？",
           "lead": "Android版1.1.77では、ズームしてネコたちを間近で見られるよ！",
-          "body": "ガレージや巨大倉庫、「北極ゆうびん」で、2本の指を広げると拡大、つまむと縮小できます。「+」と「−」のボタンも使えます。倍率の数字をタップすると100%に戻ります。\n\nいちばん強いネコはレベルの横に金の王冠が付きます。トップが複数いるときはそれぞれに付きます。ネコが1匹だけのときや、全員が同じレベルのときは、王冠は表示されません。"
+          "body": "ガレージや巨大倉庫、「北極ゆうびん」で、2本の指を広げると拡大、つまむと縮小できます。「+」と「−」のボタンも使えます。倍率の数字をタップすると100%に戻ります。\n\nレベルの横にある金色の王冠が、いちばん強いネコの目印だよ。「予約」ボタンがあるガレージでは、王冠は班長の目印にもなるよ。みんなが同じレベルでも、ネコが1匹だけでも、班長は王冠をかぶるよ。予約した箱をすべて開けるまで、王冠はその班長のままだよ。"
         },
         {
           "lang": "ru",
           "title": "Кто носит корону?",
           "lead": "Хочешь увидеть, как лапки царапают коробки? Попробуй зум в версии 1.1.77 для Android!",
-          "body": "В гаражах, на мегаскладах и в «Полярной почте» разведи два пальца, чтобы приблизить поле, или сведи их, чтобы отдалить. Можно также нажать + или −. Коснись процента, чтобы вернуться к 100%.\n\nЗолотая корона появляется рядом с уровнем каждого из самых сильных котиков на поле. Если котик один или все одного уровня, корон не будет."
+          "body": "В гаражах, на мегаскладах и в «Полярной почте» разведи два пальца, чтобы приблизить поле, или сведи их, чтобы отдалить. Можно также нажать + или −. Коснись процента, чтобы вернуться к 100%.\n\nЗолотая корона рядом с уровнем помогает найти самых сильных котиков. В гараже с кнопкой «Очередь» она также отмечает бригадира, даже если все котики одного уровня или котик всего один. Пока бригадир выполняет очередь, корона остаётся у него."
         }
       ]
     },
