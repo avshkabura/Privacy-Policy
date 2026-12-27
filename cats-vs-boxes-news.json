@@ -1,7 +1,75 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "posts": [
+    {
+      "id": "foreman-club-10187",
+      "date": "2026-12-27",
+      "art": "",
+      "polarSeason": false,
+      "texts": [
+        {
+          "lang": "uk",
+          "title": "Клуб бригадира й черга",
+          "lead": "У версії 1.1.87 для Android котик може відкривати коробки по черзі, навіть коли ти закриєш гру.",
+          "body": "Починаючи з гаража №2, натисни «Черга» біля мети гаража. З місячною підпискою «Клуб бригадира» можна додати до 5 наступних коробок.\n\nТоркнися «+» на коробці. Вільний котик рушить одразу, а зайнятий спершу закінчить свою роботу. Щоб прибрати коробку з черги, торкнися її номера. А щоб котик сам обрав найближчі коробки, натисни «Заповнити чергу».\n\nЩодня забирай подарунок клубу в крамниці на вкладці «Скрині». З підпискою нагороди за рекламу можна отримати без перегляду відео. Денні ліміти зберігаються."
+        },
+        {
+          "lang": "en",
+          "title": "Foreman Club and the box queue",
+          "lead": "In version 1.1.87 for Android, your cat can open boxes one after another, even when you close the game.",
+          "body": "Starting in Garage 2, tap Queue next to the garage goal. A monthly Foreman Club subscription lets you queue up to 5 more boxes.\n\nTap + on a box. If your cat is free, it’ll get to work right away. If it’s busy, it’ll finish its current box first. Tap a number to remove a box from the queue, or tap Fill queue to pick the nearest available boxes.\n\nClaim your daily club gift in the Chests tab of the Shop. Members can claim ad rewards without watching videos. Daily limits still apply."
+        },
+        {
+          "lang": "de",
+          "title": "Vorarbeiterclub und Kistenliste",
+          "lead": "In Version 1.1.87 für Android kann deine Katze eine Kiste nach der anderen öffnen, auch wenn du das Spiel schließt.",
+          "body": "Tippe ab Garage 2 neben dem Garagenziel auf „Liste“. Mit dem Monatsabo im Vorarbeiterclub kannst du bis zu 5 weitere Kisten einplanen.\n\nTippe auf das + an einer Kiste. Ist deine Katze frei, legt sie gleich los. Sonst öffnet sie erst ihre aktuelle Kiste fertig. Tippe auf die Nummer, um eine Kiste zu entfernen. „Liste füllen“ fügt die nächsten erreichbaren Kisten hinzu.\n\nHol dir dein tägliches Clubgeschenk im Laden unter „Truhen“. Als Mitglied erhältst du Werbebelohnungen ohne Video. Die Tageslimits gelten weiterhin."
+        },
+        {
+          "lang": "es",
+          "title": "Club del capataz y cola de cajas",
+          "lead": "En la versión 1.1.87 para Android, tu gato puede abrir cajas una tras otra aunque cierres el juego.",
+          "body": "A partir del garaje 2, toca «Cola» junto al objetivo del garaje. Con la suscripción mensual al Club del capataz puedes poner en cola hasta 5 cajas más.\n\nToca el + de una caja. Si tu gato está libre, empezará enseguida. Si está ocupado, terminará primero la caja actual. Toca el número para quitar una caja. «Llenar cola» añade las cajas disponibles más cercanas.\n\nRecoge tu regalo diario del club en la pestaña «Cofres» de la tienda. Los miembros pueden recibir las recompensas de anuncios sin ver vídeos. Se mantienen los límites diarios."
+        },
+        {
+          "lang": "fr",
+          "title": "Club du contremaître et file de caisses",
+          "lead": "Dans la version 1.1.87 pour Android, ton chat peut ouvrir les caisses les unes après les autres, même si tu fermes le jeu.",
+          "body": "Dès le garage 2, touche « File » à côté de l’objectif du garage. Avec l’abonnement mensuel au Club du contremaître, tu peux ajouter jusqu’à 5 caisses à la suite.\n\nTouche le + sur une caisse. Si ton chat est libre, il s’y met aussitôt. Sinon, il termine d’abord la caisse en cours. Touche le numéro d’une caisse pour la retirer. « Remplir la file » ajoute les caisses disponibles les plus proches.\n\nRécupère ton cadeau quotidien du club dans l’onglet « Coffres » de la boutique. Les membres obtiennent les récompenses publicitaires sans regarder de vidéo. Les limites quotidiennes restent en vigueur."
+        },
+        {
+          "lang": "it",
+          "title": "Club del caposquadra e coda di scatole",
+          "lead": "Nella versione 1.1.87 per Android il tuo gatto può aprire una scatola dopo l’altra anche se chiudi il gioco.",
+          "body": "Dal garage 2, tocca «Coda» accanto all’obiettivo del garage. Con l’abbonamento mensile al Club del caposquadra puoi mettere in coda fino ad altre 5 scatole.\n\nTocca il + su una scatola. Se il gatto è libero, si mette subito al lavoro. Altrimenti finisce prima la scatola attuale. Tocca il numero per rimuovere una scatola. «Riempi coda» aggiunge le scatole disponibili più vicine.\n\nRitira il regalo giornaliero del club nella scheda «Forzieri» del negozio. Gli iscritti possono ricevere le ricompense pubblicitarie senza guardare video. Restano i limiti giornalieri."
+        },
+        {
+          "lang": "pl",
+          "title": "Klub brygadzisty i kolejka pudełek",
+          "lead": "W wersji 1.1.87 na Androida kotek może otwierać pudełka jedno po drugim nawet po zamknięciu gry.",
+          "body": "Od garażu nr 2 stuknij „Kolejka” obok celu garażu. Miesięczna subskrypcja w Klubie brygadzisty pozwala zaplanować do 5 kolejnych pudełek.\n\nStuknij + na pudełku. Wolny kotek ruszy od razu, a zajęty najpierw dokończy otwieranie swojego pudełka. Stuknij numer, aby usunąć pudełko z kolejki. Opcja „Wypełnij kolejkę” doda najbliższe dostępne pudełka.\n\nCodziennie odbieraj klubowy prezent w zakładce „Skrzynie” w sklepie. Członkowie klubu mogą odbierać nagrody za reklamy bez oglądania filmów. Limity dzienne nadal obowiązują."
+        },
+        {
+          "lang": "pt",
+          "title": "Clube do encarregado e fila de caixas",
+          "lead": "Na versão 1.1.87 para Android, seu gato pode abrir uma caixa após a outra, mesmo se você fechar o jogo.",
+          "body": "A partir da garagem 2, toque em “Fila” ao lado do objetivo da garagem. Com a assinatura mensal do Clube do encarregado, você pode colocar até mais 5 caixas na fila.\n\nToque no + de uma caixa. Se o gato estiver livre, ele começa na hora. Se estiver ocupado, termina a caixa atual primeiro. Toque no número para tirar uma caixa da fila. “Preencher fila” adiciona as caixas disponíveis mais próximas.\n\nResgate seu presente diário do clube na aba “Baús” da loja. Quem assina pode receber as recompensas de anúncios sem assistir a vídeos. Os limites diários continuam valendo."
+        },
+        {
+          "lang": "ja",
+          "title": "班長クラブと箱の予約",
+          "lead": "Android版1.1.87では、ゲームを閉じたあともネコが箱を順番に開けてくれます。",
+          "body": "ガレージ2から、目標の横にある「予約」をタップ。月額制の「班長クラブ」に入ると、次に開ける箱を最大5個まで予約できます。\n\n箱の「+」をタップすると、手の空いているネコはすぐに出発します。作業中なら今の箱を開けてから次へ進みます。番号をタップすると予約を取り消せます。「自動で選ぶ」なら、近くにある作業可能な箱が選ばれます。\n\nクラブのプレゼントは毎日ショップの「宝箱」タブで受け取れます。会員は動画を見ずに広告報酬を受け取れます。1日の回数制限は変わりません。"
+        },
+        {
+          "lang": "ru",
+          "title": "Клуб бригадира и очередь коробок",
+          "lead": "В версии 1.1.87 для Android котик может открывать коробки одну за другой, даже если закрыть игру.",
+          "body": "Начиная с гаража №2 нажимай «Очередь» рядом с целью гаража. С ежемесячной подпиской «Клуб бригадира» можно добавить в очередь до 5 следующих коробок.\n\nКоснись «+» на коробке. Свободный котик отправится к ней сразу, а занятый сначала закончит свою работу. Чтобы убрать коробку из очереди, коснись её номера. Кнопка «Заполнить очередь» добавит ближайшие доступные коробки.\n\nКаждый день забирай подарок клуба в магазине на вкладке «Сундуки». С подпиской награды за рекламу можно получить без просмотра видео. Дневные лимиты сохраняются."
+        }
+      ]
+    },
     {
       "id": "zoom-crowns-10177",
       "date": "2026-12-24",
